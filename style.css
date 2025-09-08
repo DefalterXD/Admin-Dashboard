@@ -59,3 +59,10 @@ body {
         display: grid;
     }
 }
+
+.card {
+
+    & .icon__container {
+        display: flex;
+    }
+}
