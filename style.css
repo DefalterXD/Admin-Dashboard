@@ -10,6 +10,32 @@ body {
 
 .header__container {
     grid-area: header;
+
+    & .nav__container {
+        display: flex;
+        
+        & .search__container {
+            display: flex;
+            align-items: center;
+        }
+    
+        & .profile__container {
+            display: flex;
+        }
+    }
+
+    & .welcome__container {
+        display: flex;
+
+        & .welcome__wrapper {
+            display: flex;
+        }
+
+        & .media__container {
+            display: flex;
+            align-items: center;
+        }
+    }
 }
 
 .navbar__container {
