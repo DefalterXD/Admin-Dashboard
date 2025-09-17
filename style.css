@@ -1,3 +1,9 @@
+:root {
+    --firstColor: #1992d4;
+    --secondColor: #e2e8f0;
+    --accentTextColor: #616161;
+}
+
 body {
     min-height: 100vh;
     display: grid;
