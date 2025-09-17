@@ -145,14 +145,26 @@ body {
 .main__container {
     grid-area: main;
     display: grid;
-    grid-template-columns: 2fr 1fr;
-    grid-auto-rows: 1fr;
-    gap: 5%;
-    
+    grid-template-columns: 3fr 1fr;
+    background-color: var(--secondColor);
+    padding: 3em 2em;
+    gap: 36px;
+
+    & h2 {
+        margin-bottom: 0.6em;
+    }
+
+    & .card__container {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+    }
+
     & .card__wrapper {
         display: grid;
-        grid-template-columns: repeat(2, 1fr);
-        gap: 5%;
+        grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+        align-content: space-between;
+        gap: 36px;
     }
 
     & .aside__wrapper {
