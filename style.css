@@ -17,17 +17,42 @@ body {
 
 .header__container {
     grid-area: header;
+    padding: 1em 4em;
 
     & .nav__container {
         display: flex;
-        
+        justify-content: space-between;
+        margin-bottom: 2em;
+
+        & img {
+            max-width: 25px;
+            cursor: pointer;
+        }
+
         & .search__container {
             display: flex;
             align-items: center;
+            width: 70%;
+            gap: 20px;
         }
-    
+
         & .profile__container {
             display: flex;
+            align-items: center;
+            min-width: 20%;
+            gap: 30px;
+        }
+
+        & .profile__image {
+            max-width: 40px;
+        }
+
+        & input[type="search"] {
+            flex: 1;
+            border-radius: 24px;
+            padding: 0.4em 0.8em;
+            border: none;
+            background-color: var(--secondColor);
         }
     }
 
