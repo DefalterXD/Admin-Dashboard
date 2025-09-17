@@ -243,5 +243,12 @@ body {
 
     & .icon__container {
         display: flex;
+        justify-content: flex-end;
+        gap: 32px;
+    }
+
+    & .icon__container img {
+        max-width: 7%;
+        cursor: pointer;
     }
 }
