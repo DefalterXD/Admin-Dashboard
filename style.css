@@ -91,6 +91,7 @@ body {
 }
 
 .navbar__container {
+    background-color: var(--firstColor);
     grid-area: navbar;
     display: grid;
 
